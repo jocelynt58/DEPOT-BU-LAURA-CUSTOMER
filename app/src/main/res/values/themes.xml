@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DepotBuLaura" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/dbl_green</item>
+        <item name="colorPrimaryDark">@color/dbl_green_dark</item>
+        <item name="colorAccent">@color/dbl_gold</item>
+        <item name="android:statusBarColor">@color/dbl_green</item>
+        <item name="android:navigationBarColor">@color/dbl_cream</item>
+        <item name="android:windowBackground">@color/dbl_cream</item>
+    </style>
+</resources>
